@@ -1,0 +1,6 @@
+设置.env
+data/
+__pycache__/
+tests/sample/live_result.json
+充值码/
+dist/
